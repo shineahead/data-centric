@@ -1,0 +1,43 @@
+# Base config example. Command-line arguments override these values.
+
+# Training
+dataset: cifar100
+dataset_path: ./data
+model: r18
+seed: 42
+num_epoch: 200
+batch_size: 128
+test_batch_size: 100
+lr: 0.1
+log_interval: 100
+log_dir: logs
+save_model: false
+
+# Optimizer
+optimizer: lars
+momentum: 0.9
+weight_decay: 0.0005
+
+# OneCycle scheduler
+scheduler: onecycle
+max_lr: 5.2
+div_factor: 25
+final_div: 10000
+pct_start: 0.3
+
+# InfoBatch
+ratio: 0.7
+delta: 0.875
+
+# Experiment tags used in log filenames
+is_magnitude: false
+mag_way: none
+lamda: 0.0
+
+# Compatibility options kept for existing commands
+label_smoothing: 0.1
+state_dim: 2048
+action_dim: 1
+use_orthogonal_init: true
+use_reward_norm: false
+max_step: 200

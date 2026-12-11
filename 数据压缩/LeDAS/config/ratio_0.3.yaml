@@ -1,0 +1,5 @@
+optimizer: lars
+max_lr: 5.2
+delta: 0.875
+ratio: 0.3
+dataset_path: /home/haigan/datasets
